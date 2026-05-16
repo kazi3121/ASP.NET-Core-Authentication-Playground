@@ -1,0 +1,6 @@
+@role_claim_policy_and_authorization_HostAddress = http://localhost:5129
+
+GET {{role_claim_policy_and_authorization_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
